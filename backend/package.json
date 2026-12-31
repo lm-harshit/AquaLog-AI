@@ -1,0 +1,8 @@
+{
+  "name": "@aqualog/backend",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "groq-sdk": "^1.6.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "@aqualog/shared",
+  "private": true,
+  "type": "module"
+}

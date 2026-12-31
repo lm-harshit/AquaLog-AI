@@ -1,0 +1,157 @@
+.aiBox,
+.aiPending,
+.aiError {
+  background: var(--tint);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-block: 12px;
+  overflow-wrap: anywhere;
+}
+.aiBox p {
+  margin: 5px 0;
+}
+.aiLabel,
+.aiBox .lucide {
+  color: var(--teal);
+}
+.aiLabel {
+  font-size: 12px;
+  font-weight: 600;
+}
+.aiLabel svg.lucide {
+  width: 14px;
+  margin-inline: 3px;
+}
+.aiPending svg {
+  animation: ai-spin 1s linear infinite;
+}
+.aiError {
+  background: #fff1e3;
+  color: #803700;
+}
+.aiPending button,
+.aiError button {
+  font-weight: 650;
+}
+.aiBox .btn,
+.panel .btn {
+  white-space: normal;
+  text-align: left;
+  max-width: 100%;
+}
+.aiBox audio {
+  width: 100%;
+}
+.evidencePair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.evidencePhoto {
+  position: relative;
+  background: var(--bg);
+  border-radius: 9px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+.evidencePhoto img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: contain;
+}
+.evidencePhoto svg,
+.zoomPhoto button {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  color: white;
+  background: #132f35b8;
+  padding: 5px;
+  border-radius: 5px;
+  width: 30px;
+  height: 30px;
+}
+.zoomPhoto {
+  width: min(1000px, 95vw);
+  height: fit-content;
+  max-height: 95dvh;
+  margin: auto;
+  border-radius: 12px;
+}
+.zoomPhoto img {
+  max-height: 85dvh;
+  margin: auto;
+}
+.proseLines {
+  white-space: pre-line;
+  line-height: 1.8;
+}
+.recording {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #dc4141;
+  border-radius: 50%;
+  animation: pulse 0.8s linear infinite alternate;
+}
+.aiBox .primary svg {
+  color: white;
+}
+.conversation > div {
+  overflow-wrap: anywhere;
+}
+.conversation ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+@keyframes ai-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.aiBox,
+.aiBox > *,
+.evidencePair > * {
+  min-width: 0;
+}
+.aiBox select,
+.aiBox .btn,
+.aiLabel,
+.aiBox audio {
+  max-width: 100%;
+}
+.aiPending,
+.aiError,
+.aiBox .between {
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.aiPending button,
+.aiError button {
+  min-height: 40px;
+}
+@media (max-width: 540px) {
+  .aiBox {
+    padding: 12px;
+  }
+  .aiBox .row,
+  .aiBox .between {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .aiBox .row select,
+  .aiBox .btn {
+    width: 100%;
+  }
+  .evidencePair {
+    gap: 8px;
+  }
+  .evidencePair .between {
+    flex-wrap: wrap;
+  }
+  .evidencePair select {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,46 @@
+node_modules/
+dist/
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.envrc
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+
+# Runtime media, database storage and backups
+.local/
+uploads/
+private-uploads/
+photos/
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.wav
+db-data/
+mongo-data/
+mongodb-data/
+data/db/
+dump/
+*.db
+*.sqlite*
+*.bson
+*.wt
+*.zip
+*.bak
+
+# Test and build artifacts
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+.vite/
+*.log
+coverage/
+*.tsbuildinfo
